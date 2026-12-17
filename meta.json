@@ -1,0 +1,87 @@
+{
+ "app": "BrainPOP",
+ "app_store_id": "364894352",
+ "domain": "brainpop.com",
+ "url": "https://eddieatadapty.github.io/brainpop-flow-rebuild/",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "Ed-tech has to work for every teacher — not just the early adopters.",
+   "headline": "Trusted by schools, in your home.",
+   "paywall_opens_on": "Teacher-approved learning that starts at home: 1.3M teachers, 25M students, ★ 4.7",
+   "note": "asks what BrainPOP is for at home; this week's class topic before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "Make room for Moby.",
+   "headline": "Make room for Moby.",
+   "paywall_opens_on": "their POP Quiz answer: 900+ topics like Mars",
+   "note": "today's featured movie and question 1 of the POP Quiz before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "Give curious minds more to explore with BrainPOP Jr.",
+   "headline": "Learning that grows with your child.",
+   "paywall_opens_on": "Combo (BrainPOP + BrainPOP Jr.) when K–3 is picked",
+   "note": "asks only the kids' grades"
+  }
+ ],
+ "prices": {
+  "yearly": "$129.99",
+  "monthly": "$15.99",
+  "combo_yearly": "$159.99",
+  "combo_monthly": "$19.99",
+  "trial": "free trial (length not on the App Store listing; two weeks on brainpop.com)",
+  "source": "US App Store in-app purchases; brainpop.com/at-home/family"
+ },
+ "today": {
+  "text": "every Meta ad links to brainpop.com and speaks to educators; none opens the app or its family plans",
+  "source": "audit_frames"
+ },
+ "asks": [
+  "What would you like BrainPOP for at home?",
+  "How do your kids like to learn?",
+  "Which grades are your kids in?"
+ ],
+ "rebuild": "each ad's promise said to a parent on the first screen, one question, a first topic before any price, and a paywall that names what the family came for",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the ad’s promise",
+   "screen": "Arrive",
+   "outcome": "purchases +5–10%"
+  },
+  {
+   "n": 2,
+   "title": "Ask one question, and use the answer",
+   "screen": "One question",
+   "outcome": "purchases +5–10%"
+  },
+  {
+   "n": 3,
+   "title": "A first topic before any price",
+   "screen": "First topic",
+   "outcome": "purchases +10–20%"
+  },
+  {
+   "n": 4,
+   "title": "Proof where parents decide",
+   "screen": "Paywall",
+   "outcome": "purchases +5–15%"
+  },
+  {
+   "n": 5,
+   "title": "Make the year, and Combo, plain",
+   "screen": "Paywall",
+   "outcome": "ARPU +5–10%"
+  }
+ ],
+ "outcome": {
+  "purchases": "+10–20%",
+  "arpu": "+5–10%"
+ },
+ "languages": [
+  "EN",
+  "ES"
+ ]
+}
